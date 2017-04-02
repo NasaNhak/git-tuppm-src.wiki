@@ -1,4 +1,4 @@
-How to add BGM from any other mission:
+### How to add BGM from any other mission:
 1. First find the code associated with the BGM track via the mission specific '_sequence' or '_demo' Lua file. In this example, I have taken the heli pullout BGM from Mission 2 Diamond Dogs:
 	TppSound.SetSceneBGM("bgm_mtbs_departure")
 	TppSound.SetSceneBGMSwitch("Set_Switch_bgm_s10030_departure")
@@ -125,20 +125,12 @@ How to add BGM from any other mission:
 
 22. It may be possible to load sbp sound banks across chunks provided they are added to 00.dat
 
-Final results:
+
+**Final results:**
+
 https://youtu.be/4jWel1BPF1Q
+
 https://youtu.be/xpUNNDQW6KY
+
 https://youtu.be/58aX4zDia_8
 
-
-@morbidslinky Helispaces have the following fpkds associated with them:
-	h40010_area.fpkd
-	h40020_area.fpkd
-	h40050_area.fpkd
-	h40010_area.fpkd
-
-While they do have '_sound_music.fox2' file, this file does not refer to any sdf file. They do have '_sound_se.fox2' as well which does refer to sdf files which in turn refer to either "se" or "vox" sbp packs. These are sound effect and dialogue packs not BGM.
-
-The reason I mention this is for that elusive sortie prep BGM.
-
-So my guess is that the BGM is either part of the exe(highly unlikely) or is stitched together with some other common BGM file that is loaded for the ACC
